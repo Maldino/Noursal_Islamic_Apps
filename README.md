@@ -1,1 +1,0 @@
-# Noursal_Islamic_Apps
